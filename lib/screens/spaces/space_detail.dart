@@ -1,8 +1,3 @@
-// lib/screens/spaces/space_detail_screen.dart
-// Detail screen shown when a space tile is tapped.
-// Displays full description, features list, and photo placeholder.
-// Each space routes here — data driven from SpaceModel.
-
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import '../../theme/app_theme.dart';
